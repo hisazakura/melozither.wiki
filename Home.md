@@ -6,6 +6,11 @@ Guzheng is a Chinese plucked zither. It has 21 strings with pentatonic scale in 
 
 To use a Guzheng, you must have a Book and Quill or Written Book in your hand where it is written a formatted Music Sheet. Book with multiple pages will be combined.
 
+## Obtaining
+
+### Crafting
+<img src="https://cdn.discordapp.com/attachments/906426061657604131/1163373741733056642/image.png">
+
 ## Sheet Formatting
 
 | Note | Character | Note | Character | Note   | Character |
