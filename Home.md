@@ -9,7 +9,7 @@ To use a Guzheng, you must have a Book and Quill or Written Book in your hand wh
 ## Obtaining
 
 ### Crafting
-<img src="https://cdn.discordapp.com/attachments/906426061657604131/1163373741733056642/image.png">
+![image](https://github.com/user-attachments/assets/2b270957-8851-46c4-b8f9-79bcf6d1a0af)
 
 ## Sheet Formatting
 
